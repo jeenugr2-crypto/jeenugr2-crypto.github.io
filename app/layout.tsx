@@ -3,8 +3,8 @@ import Script from 'next/script';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.pragyan-academy.in'),
-  title: 'Pragyan Academy by Mansee Gaur | Maths Made Joyful',
-  description: 'Personal online Maths coaching that builds confidence, strengthens concepts and helps children enjoy learning.',
+  title: 'Pragyan Academy | Online Maths Coaching',
+  description: 'Online Maths coaching for CBSE, ICSE and IGCSE students in India, Dubai and Australia, including CMO, IMO and SEAMO Olympiad preparation.',
   icons: { icon: '/images/pragyan-academy-icon.png', apple: '/images/pragyan-academy-icon.png' },
 };
 

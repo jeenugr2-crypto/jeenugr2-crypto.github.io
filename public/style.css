@@ -878,7 +878,12 @@ ul { list-style: none; margin: 0; padding: 0; }
 .footer__policies { grid-column: 1 / -1; align-items: center; border-top: 1px solid var(--line); padding-top: 1rem; }
 .footer__policies a { color: var(--ink-soft); text-decoration: underline; text-underline-offset: .2em; font-size: .9rem; }
 .badge { display: none !important; }
+.coverage-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 2rem; }
+.coverage-grid article { padding: 1.4rem; background: var(--cream); border: 1px solid var(--line); border-radius: 18px; }
+.coverage-grid h3 { margin: 0 0 .5rem; font-family: var(--serif); font-size: 1.45rem; }
+.coverage-grid p { margin: 0; color: var(--ink-soft); line-height: 1.6; }
 @media (max-width: 768px) {
+  .coverage-grid { grid-template-columns: 1fr; }
   .nav__inner { height: auto; min-height: 72px; flex-wrap: wrap; padding-top: .6rem; padding-bottom: .6rem; }
   .nav__links { display: flex; order: 3; width: 100%; justify-content: center; flex-wrap: wrap; gap: .35rem 1rem; margin: 0; padding: .35rem 0; }
   .nav__links a, .footer__policies a { min-height: 44px; display: inline-flex; align-items: center; }
