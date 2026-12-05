@@ -25,6 +25,6 @@ export default function Home() {
     .replace('Personal &amp; online sessions available', 'Online tutoring · Contact us to confirm class availability')
     .replace('Mon – Sat · 9:00 AM – 8:00 PM', 'Mon – Sat · 9:00 AM – 8:00 PM IST')
     .replace('<!-- ===== APPROACH / WHY ===== -->', '<section class="about learning-coverage" aria-labelledby="coverage-title"><div class="container"><span class="eyebrow">Learning without borders</span><h2 class="h2" id="coverage-title">Support for your child’s board and goals.</h2><div class="coverage-grid"><article><h3>Boards</h3><p>CBSE · ICSE · IGCSE</p></article><article><h3>Students in</h3><p>India · Dubai · Australia</p></article><article><h3>Olympiad preparation</h3><p>CMO · IMO · SEAMO</p></article></div></div></section>\n\n<!-- ===== APPROACH / WHY ===== -->')
-    .replace('<p class="footer__copy">', '<nav class="footer__policies" aria-label="Policies"><a href="/policies/">Policies</a><a href="/policies/privacy/">Privacy</a><a href="/policies/terms/">Terms</a><a href="/policies/refunds/">Refunds</a><a href="/policies/pricing/">Pricing</a><a href="/policies/contact/">Contact</a></nav><p class="footer__copy">');
+    .replace('<nav class="social-links" aria-label="Follow Pragyan Academy and connect with Mansee">', '<nav class="social-links" aria-label="Follow Pragyan Academy and connect with Mansee"><a href="mailto:gaurmansee164@gmail.com">Email Pragyan Academy</a>');
   return <div dangerouslySetInnerHTML={{ __html: content }} />;
 }

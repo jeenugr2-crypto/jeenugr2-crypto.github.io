@@ -1,2 +1,22 @@
-export const metadata = { title: 'Privacy policy | Pragyan Academy', alternates: { canonical: '/policies/privacy/' } };
-export default function Privacy() { return <><span className="eyebrow">Effective December 5, 2026</span><h1 className="h2">Privacy policy</h1><p>Pragyan Academy collects information a parent provides to respond to enquiries, arrange tutoring and manage demo bookings. This may include a parent’s name, email address, phone number, a child’s grade and subject, and information the parent chooses to share about learning needs.</p><h2>Bookings and service providers</h2><p>Calendar bookings are handled through Cal ID. Its service may process booking details under its own privacy terms. Please review its notice when booking.</p><h2>Children’s information</h2><p>Please have a parent or guardian submit booking details and communicate with us on behalf of a child. We use child-related information only to prepare and provide tutoring and communicate with the parent or guardian.</p><h2>Contact and requests</h2><p>For privacy questions or to request correction or deletion of information, call or WhatsApp <a href="tel:+917568540848">+91 75685 40848</a>.</p><p>We do not currently use advertising or analytics cookies on this website.</p></>; }
+export const metadata = {
+  title: 'Privacy policy | Pragyan Academy',
+  alternates: { canonical: '/policies/privacy/' },
+};
+
+export default function Privacy() {
+  return <>
+    <span className="eyebrow">Effective December 5, 2026</span>
+    <h1 className="h2">Privacy policy</h1>
+    <p>Pragyan Academy uses information parents choose to provide to answer enquiries, arrange a free first connect or demo, schedule classes and provide tutoring. This can include a parent’s name, email address and phone number, and—if the parent includes them in the booking notes—the student’s grade, board, subject and learning needs.</p>
+    <h2>Calendar bookings and communication</h2>
+    <p>Bookings are made through Cal ID, which processes the details entered in its calendar form under its own privacy terms. If you contact us by WhatsApp or email, those services also process your message and contact details under their own terms. Please avoid including sensitive information about a student in booking notes or messages.</p>
+    <h2>How we use information</h2>
+    <p>We use booking and enquiry details to reply to families, prepare for the requested session, manage schedules and provide tutoring. We do not sell this information or use it to target advertising to children.</p>
+    <h2>Children’s information</h2>
+    <p>Parents or guardians should make bookings and contact us on a student’s behalf. We use information about a student only for the requested enquiry, session preparation and tutoring.</p>
+    <h2>Storage and requests</h2>
+    <p>Cal ID and the communication services you choose may retain information under their own policies. Pragyan Academy keeps enquiry and tutoring information while it is needed to respond, provide services and maintain relevant records. To ask a question or request access, correction or deletion of information held by us, email <a href="mailto:gaurmansee164@gmail.com">gaurmansee164@gmail.com</a>.</p>
+    <h2>Website analytics</h2>
+    <p>This website does not currently use Google Analytics or advertising tracking. We will update this notice before adding analytics.</p>
+  </>;
+}
