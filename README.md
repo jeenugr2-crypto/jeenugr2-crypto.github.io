@@ -1,4 +1,17 @@
-# Pragyan Academy demo bookings
+# Pragyan Academy
+
+The site is built with Next.js and deployed to GitHub Pages as a static export. Pushes to `main` build `out/` and deploy it with GitHub Actions. Keep the custom-domain `CNAME` file in the repository.
+
+## Local development
+
+```sh
+npm ci
+npm run dev
+```
+
+For a production build, run `npm run build`; the static site is generated in `out/`.
+
+## Demo booking
 
 The website is hosted on GitHub Pages. The demo section links directly to the merchant's Cal ID event `https://cal.id/pragyan-academy/demo-1-1`. The merchant configured Razorpay payment collection in that Cal ID event. Parents choose a slot, enter their details, and pay ₹49 through Cal ID's Razorpay integration to confirm a 30-minute demo. The site offers WhatsApp help if the booking or meeting link does not arrive.
 
