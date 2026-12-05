@@ -1,7 +1,7 @@
 {
-  "name": "Pragyan Academy — Maths & Science Coaching",
+  "name": "Pragyan Academy — Maths Coaching",
   "short_name": "Pragyan Academy",
-  "description": "Personalized online Maths and Science coaching for students.",
+  "description": "Online Maths coaching for Grades 1–12, with small groups and 45-minute classes.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
