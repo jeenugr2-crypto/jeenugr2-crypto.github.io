@@ -4,7 +4,7 @@
   var counter = document.querySelector('[data-count-to]');
 
   function finishCounter() {
-    if (counter) counter.textContent = counter.getAttribute('data-count-to') + '+';
+    if (counter) counter.textContent = Number(counter.getAttribute('data-count-to')).toLocaleString('en-IN') + '+';
   }
 
   if (reduceMotion || !('IntersectionObserver' in window)) {
@@ -53,7 +53,7 @@
     function tick(now) {
       var progress = Math.min((now - start) / duration, 1);
       var eased = 1 - Math.pow(1 - progress, 3);
-      counter.textContent = Math.round(target * eased) + '+';
+      counter.textContent = Math.round(target * eased).toLocaleString('en-IN') + '+';
       if (progress < 1) requestAnimationFrame(tick);
     }
 
