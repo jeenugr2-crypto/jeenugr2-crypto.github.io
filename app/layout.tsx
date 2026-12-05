@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Script from 'next/script';
+import { AnalyticsConsent } from './components/AnalyticsConsent';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.pragyan-academy.in'),
@@ -16,6 +17,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="/style.css" />
   </head><body>{children}
+    <AnalyticsConsent />
     <Script src="/theme.js" strategy="afterInteractive" />
     <Script src="/testimonials.js" strategy="afterInteractive" />
     <Script src="/motion.js" strategy="afterInteractive" />
