@@ -875,7 +875,8 @@ ul { list-style: none; margin: 0; padding: 0; }
 .policy-list { display: grid; margin-top: 2rem; border-top: 1px solid var(--line); }
 .policy-list a { display: flex; justify-content: space-between; padding: 1rem .25rem; border-bottom: 1px solid var(--line); font-size: 1.1rem; }
 .footer__policies { display: flex; flex-wrap: wrap; gap: 1rem; }
-.footer__policies a { color: var(--ink-soft); text-decoration: underline; text-underline-offset: .2em; }
+.footer__policies { grid-column: 1 / -1; align-items: center; border-top: 1px solid var(--line); padding-top: 1rem; }
+.footer__policies a { color: var(--ink-soft); text-decoration: underline; text-underline-offset: .2em; font-size: .9rem; }
 .badge { display: none !important; }
 @media (max-width: 768px) {
   .nav__inner { height: auto; min-height: 72px; flex-wrap: wrap; padding-top: .6rem; padding-bottom: .6rem; }

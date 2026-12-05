@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   metadataBase: new URL('https://www.pragyan-academy.in'),
   title: 'Pragyan Academy by Mansee Gaur | Maths Made Joyful',
   description: 'Personal online Maths coaching that builds confidence, strengthens concepts and helps children enjoy learning.',
-  icons: { icon: '/favicon.jpg', apple: '/favicon.jpg' },
+  icons: { icon: '/images/pragyan-academy-icon.png', apple: '/images/pragyan-academy-icon.png' },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
@@ -18,5 +18,6 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   </head><body>{children}
     <Script src="/theme.js" strategy="afterInteractive" />
     <Script src="/testimonials.js" strategy="afterInteractive" />
+    <Script src="/motion.js" strategy="afterInteractive" />
   </body></html>;
 }

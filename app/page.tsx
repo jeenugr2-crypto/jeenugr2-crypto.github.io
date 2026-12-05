@@ -23,6 +23,6 @@ export default function Home() {
     .replace('Every doubt heard, every child seen.', 'Lessons shaped around your child’s questions.')
     .replace('Personal &amp; online sessions available', 'Online tutoring · Contact us to confirm class availability')
     .replace('Mon – Sat · 9:00 AM – 8:00 PM', 'Mon – Sat · 9:00 AM – 8:00 PM IST')
-    .replace('</div>\n      <p class="footer__copy">', '</div>\n      <nav class="footer__policies" aria-label="Policies"><a href="/policies/">Policies</a><a href="/policies/pricing/">Pricing</a><a href="/policies/contact/">Contact</a></nav>\n      <p class="footer__copy">');
+    .replace('<p class="footer__copy">', '<nav class="footer__policies" aria-label="Policies"><a href="/policies/">Policies</a><a href="/policies/privacy/">Privacy</a><a href="/policies/terms/">Terms</a><a href="/policies/refunds/">Refunds</a><a href="/policies/pricing/">Pricing</a><a href="/policies/contact/">Contact</a></nav><p class="footer__copy">');
   return <div dangerouslySetInnerHTML={{ __html: content }} />;
 }
