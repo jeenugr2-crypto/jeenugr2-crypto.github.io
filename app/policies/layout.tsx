@@ -7,6 +7,6 @@ export default function PolicyLayout({ children }: Readonly<{ children: React.Re
       <Link href="/" className="btn btn--outline btn--sm">Back to home</Link>
     </div></header>
     <main className="policy-page"><div className="container policy-page__inner">{children}</div></main>
-    <footer className="footer"><div className="container footer__inner"><Link href="/">Pragyan Academy</Link><a href="mailto:gaurmansee164@gmail.com">gaurmansee164@gmail.com</a><a href="tel:+917568540848">+91 75685 40848</a></div></footer>
+    <footer className="footer"><div className="container footer__inner"><Link href="/">Pragyan Academy</Link><a href="mailto:gaurmansee164@gmail.com">gaurmansee164@gmail.com</a><a href="tel:+917568540848">+91 75685 40848</a><nav className="footer__policies" aria-label="Policies and contact"><Link href="/policies/privacy/">Privacy</Link><Link href="/policies/terms/">Terms</Link><Link href="/policies/refunds/">Refunds and cancellation</Link><Link href="/policies/pricing/">Pricing</Link><Link href="/policies/contact/">Contact</Link></nav></div></footer>
   </>;
 }

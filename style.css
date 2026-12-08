@@ -716,6 +716,9 @@ ul { list-style: none; margin: 0; padding: 0; }
   transition: color .15s;
 }
 .footer__links a:hover { color: var(--coral); }
+.footer__policies { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: .65rem 1.25rem; }
+.footer__policies a { color: var(--ink-soft); font-size: .86rem; text-underline-offset: 4px; }
+.footer__policies a:hover { color: var(--coral); }
 .footer__copy { justify-self: end; font-size: 0.8rem; color: var(--ink-soft); }
 .social-links { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; }
 .social-links a { display: inline-flex; align-items: center; gap: .4rem; padding-block: .5rem; color: var(--teal); text-decoration: underline; text-underline-offset: 4px; font-size: .95rem; }
