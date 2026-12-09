@@ -188,7 +188,7 @@ ul { list-style: none; margin: 0; padding: 0; }
 
 .btn--primary {
   background: var(--coral);
-  color: var(--white);
+  color: #17151a;
   box-shadow: 0 10px 24px rgba(217,102,63,0.28);
 }
 .btn--primary:hover { background: var(--coral-dark); box-shadow: 0 14px 30px rgba(217,102,63,0.34); }
