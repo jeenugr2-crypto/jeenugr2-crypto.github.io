@@ -13,6 +13,6 @@ For a production build, run `npm run build`; the static site is generated in `ou
 
 ## Demo booking
 
-The homepage and `book-demo.html` link directly to the Cal ID event `https://cal.id/pragyan-academy/demo-1-1`. The first connect or demo is offered free; parents choose a calendar slot and receive confirmation and meeting details by email. The Cal ID event's payment requirement must be disabled in the Cal ID account for this promise to match the actual booking flow. Booking questions can be sent through WhatsApp.
+The homepage and `/book-demo/` link directly to the Cal ID event `https://cal.id/pragyan-academy/demo-1-1`. `/book-demo.html` redirects to `/book-demo/` for older links. The first connect or demo is offered free; parents choose a calendar slot and receive confirmation and meeting details by email. The Cal ID event's payment requirement must be disabled in the Cal ID account for this promise to match the actual booking flow. Booking questions can be sent through WhatsApp.
 
 To preview locally, run `python3 -m http.server 8000` in this directory and open `http://localhost:8000`.

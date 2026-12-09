@@ -1,7 +1,7 @@
 export const metadata = {
   title: 'Book a free first connect | Pragyan Academy',
   description: 'Book a free first connect or demo for online Maths coaching at Pragyan Academy.',
-  alternates: { canonical: '/book-demo.html' },
+  alternates: { canonical: '/book-demo/' },
 };
 
 export default function BookDemo() {
