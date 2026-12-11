@@ -54,7 +54,6 @@ export function AnalyticsConsent() {
       window.localStorage.setItem(choiceKey, saved);
     }
     setChoice(saved);
-    setShowBanner(!hasSavedChoice);
     if (saved === 'accepted') loadAnalytics();
 
     const openSettings = () => setShowBanner(true);
