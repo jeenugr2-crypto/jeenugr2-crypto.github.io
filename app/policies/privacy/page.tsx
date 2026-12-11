@@ -19,7 +19,7 @@ export default function Privacy() {
     <h2>Storage and requests</h2>
     <p>Cal ID and the communication services you choose may retain information under their own policies. Pragyan Academy keeps enquiry and tutoring information while it is needed to respond, provide services and maintain relevant records. To ask a question or request access, correction or deletion of information held by us, email <a href="mailto:gaurmansee164@gmail.com">gaurmansee164@gmail.com</a>.</p>
     <h2>Website analytics</h2>
-    <p>If you allow analytics, this site uses Google Analytics 4 to measure page visits and general site usage. The Google tag may use cookies or similar technologies and sends usage information to Google to provide reports. We have disabled Google Signals and ad personalisation. Analytics does not load unless you select “Allow analytics” in the site notice. You can change your choice below.</p>
+    <p>This site uses Google Analytics 4 by default to measure page visits and general site usage. The Google tag may use cookies or similar technologies and sends usage information to Google to provide reports. We have disabled Google Signals and ad personalisation. You can turn analytics off or change your choice below.</p>
     <AnalyticsSettingsButton />
   </>;
 }

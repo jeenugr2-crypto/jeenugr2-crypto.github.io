@@ -47,9 +47,14 @@ export function AnalyticsConsent() {
   const [showBanner, setShowBanner] = useState(false);
 
   useEffect(() => {
-    const saved = window.localStorage.getItem(choiceKey);
+    let saved = window.localStorage.getItem(choiceKey);
+    const hasSavedChoice = saved === 'accepted' || saved === 'rejected';
+    if (!hasSavedChoice) {
+      saved = 'accepted';
+      window.localStorage.setItem(choiceKey, saved);
+    }
     setChoice(saved);
-    setShowBanner(!saved);
+    setShowBanner(!hasSavedChoice);
     if (saved === 'accepted') loadAnalytics();
 
     const openSettings = () => setShowBanner(true);
@@ -74,10 +79,10 @@ export function AnalyticsConsent() {
   if (!showBanner) return null;
 
   return <aside className="analytics-notice" aria-label="Analytics choice">
-    <p>May we use Google Analytics to understand visits and improve the site? Analytics stays off unless you allow it. We do not use it for advertising.</p>
+    <p>Google Analytics is on by default to help us understand site visits. You can turn it off now or change your choice later in the privacy settings. We do not use it for advertising.</p>
     <div className="analytics-notice__actions">
-      <button type="button" onClick={() => choose('accepted')}>Allow analytics</button>
-      <button type="button" className="analytics-notice__secondary" onClick={() => choose('rejected')}>No thanks</button>
+      <button type="button" onClick={() => choose('accepted')}>Keep analytics on</button>
+      <button type="button" className="analytics-notice__secondary" onClick={() => choose('rejected')}>Turn analytics off</button>
     </div>
   </aside>;
 }
