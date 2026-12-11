@@ -20,7 +20,9 @@ function loadAnalytics() {
     return;
   }
   window.dataLayer = window.dataLayer || [];
-  window.gtag = (...args: unknown[]) => window.dataLayer?.push(args);
+  window.gtag = function () {
+    window.dataLayer?.push(arguments);
+  };
   window.gtag('consent', 'default', {
     analytics_storage: 'denied',
     ad_storage: 'denied',
@@ -64,7 +66,11 @@ export function AnalyticsConsent() {
   useEffect(() => {
     if (choice !== 'accepted') return;
     loadAnalytics();
-    window.gtag?.('event', 'page_view', { page_path: pathname });
+    window.gtag?.('event', 'page_view', {
+      page_location: window.location.href,
+      page_title: document.title,
+      page_path: pathname,
+    });
   }, [choice, pathname]);
 
   function choose(value: 'accepted' | 'rejected') {
